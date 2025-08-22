@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(37, 39, 71);
+}
+
+.title1 {
+    border: 3px solid rgb(44, 38, 92);
+    background-color: rgb(44, 38, 92);
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+}
+
+.title2 {
+    border: 3px solid gray;
+    border-radius: 7.5px;
+}
+
+table,
+td,
+th {
+    border: 3px solid gray;
+    border-collapse: collapse;
+}
+
+table {
+    width: 100%;
+}
+
+.title4{
+    background-color: orange;
+}
+
+.title5{
+    background-color: black;
+}
+
+.title6{
+    border: 3px solid rgb(33, 33, 33);
+    background-color: rgb(33, 33, 33);
+    border-radius: 15px;
+    width: min-content;  
+}
+.title7{
+    color: orange;
+}
